@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Meu app aleatório</string>
+    <string name="iniciar">INICIAR</string>
+    <string name="selecione_genero">SELECIONE O GÊNERO QUE VOCÊ DESEJA ASSISTIR</string>
+    <string name="romance">ROMANCE 😍</string>
+    <string name="comedia">COMÉDIA 😂</string>
+    <string name="acao">AÇÃO 💥</string>
+    <string name="desc_diario">Tudo começa nos anos 40, na Carolina do Sul. Noah (um operário focado e romântico) e Allie (uma garota rica e cheia de vida) vivem aquele amor de verão intenso que todo mundo sonha, mas que a família dela odeia.\nO problema? A vida acontece. Eles são separados pela classe social, pela guerra e por centenas de cartas que nunca chegaram ao destino.</string>
+    <string name="desc_gente_grande">Cinco amigos de infância que jogavam no mesmo time de basquete se reencontram trinta anos depois. O motivo é triste – o falecimento do antigo treinador – mas eles decidem transformar o luto em uma celebração, alugando uma casa no lago para passar o feriado de com suas famílias. O choque cultural é o ponto alto: de um lado, os pais querendo reviver os \"velhos tempos\" de brincadeiras ao ar livre; do outro, os filhos modernos que não desgrudam do celular.</string>
+    <string name="desc_superman">Esqueça aquela história de ver o planeta Krypton explodindo pela milésima vez ou o jovem Clark descobrindo seus poderes em uma fazenda! Aqui, ele já é o Superman, já trabalha no Daily Planet e já tenta salvar o mundo. A trama foca no conflito interno dele: como ser um cara legal e \"certinho\" em um mundo moderno que acha que ser gentil é coisa de gente boba ou ultrapassada. Tentando conciliar sua herança alienígena com os valores de seus pais humanos.</string>
+    <string name="desc_spiderman">Miles Morales é um jovem do Brooklyn que ganha poderes após ser picado por uma aranha radioativa, mas vê tudo virar de cabeça para baixo quando uma máquina de multiverso traz cinco versões alternativas e bizarras do herói para a sua realidade. Embalado por uma animação que parece um quadrinho vivo e muita música boa, esse grupo improvisado precisa ensinar Miles a dominar seus poderes para derrotar o Rei do Crime e salvar o multiverso inteiro antes que a realidade colapse.</string>
+    <string name="desc_simplesmente">Simplesmente Acontece acompanha Rosie e Alex, dois melhores amigos de infância que são claramente almas gêmeas, mas passam a vida inteira desencontrados por causa do destino (e de escolhas bem questionáveis). Entre gravidez inesperada, casamentos errados, mudanças de país e fusos horários, a vida deles vira um caos absoluto, mas aquela química e a pergunta do milhão continuam lá: será que a amizade deles aguenta virar amor, ou o tempo deles já passou?</string>
+    <string name="mil">Jack McCall é um agente literário super tagarela que se mete com um guru e acorda com uma árvore mística no quintal: a cada palavra que ele fala, uma folha cai — e se todas caírem, ele morre. Agora, o cara mais falador do mundo precisa reaprender a se comunicar em silêncio absoluto para salvar a própria pele e consertar suas mancadas antes que o tempo acabe.</string>
+
+
+</resources>
